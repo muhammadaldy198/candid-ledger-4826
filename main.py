@@ -1,9 +1,9 @@
 """make.fun entry: The Honest Excuse. Writes one line to /output/entry.txt."""
 import os
 
-LINE = ("Boss, the report is late because I spent three days dreading your notes "
+LINE = ("Boss, I missed the report deadline because I spent three days dreading your notes "
         "on my bad first draft instead of spending one hour writing the bad first draft; "
-        "you'll have it, bad, Thursday at 10am.")
+        "you'll have it, bad, tomorrow at 10am.")
 
 
 def main() -> None:
